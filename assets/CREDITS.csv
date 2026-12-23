@@ -1,0 +1,79 @@
+﻿檔案,素材編號,來源網址,作者,授權,授權連結,修改內容
+public/assets/focus/focus-factory.webp,focus-sheet-01,art/source/focus-sheet-01.jpg,AI 產圖（Nano Banana，經 Google Antigravity CLI）,依 Google 服務條款,https://policies.google.com/terms,去背、切割、縮放
+public/assets/focus/focus-helmet.webp,focus-sheet-01,art/source/focus-sheet-01.jpg,AI 產圖（Nano Banana，經 Google Antigravity CLI）,依 Google 服務條款,https://policies.google.com/terms,去背、切割、縮放
+public/assets/focus/focus-rifles.webp,focus-sheet-01,art/source/focus-sheet-01.jpg,AI 產圖（Nano Banana，經 Google Antigravity CLI）,依 Google 服務條款,https://policies.google.com/terms,去背、切割、縮放
+public/assets/focus/focus-railway.webp,focus-sheet-01,art/source/focus-sheet-01.jpg,AI 產圖（Nano Banana，經 Google Antigravity CLI）,依 Google 服務條款,https://policies.google.com/terms,去背、切割、縮放
+public/assets/focus/focus-book.webp,focus-sheet-01,art/source/focus-sheet-01.jpg,AI 產圖（Nano Banana，經 Google Antigravity CLI）,依 Google 服務條款,https://policies.google.com/terms,去背、切割、縮放
+public/assets/focus/focus-handshake.webp,focus-sheet-01,art/source/focus-sheet-01.jpg,AI 產圖（Nano Banana，經 Google Antigravity CLI）,依 Google 服務條款,https://policies.google.com/terms,去背、切割、縮放
+public/assets/focus/focus-battleship.webp,focus-sheet-01,art/source/focus-sheet-01.jpg,AI 產圖（Nano Banana，經 Google Antigravity CLI）,依 Google 服務條款,https://policies.google.com/terms,去背、切割、縮放
+public/assets/focus/focus-aircraft.webp,focus-sheet-01,art/source/focus-sheet-01.jpg,AI 產圖（Nano Banana，經 Google Antigravity CLI）,依 Google 服務條款,https://policies.google.com/terms,去背、切割、縮放
+public/assets/focus/focus-bridge.webp,focus-sheet-01,art/source/focus-sheet-01.jpg,AI 產圖（Nano Banana，經 Google Antigravity CLI）,依 Google 服務條款,https://policies.google.com/terms,去背、切割、縮放
+public/assets/textures/texture-steel.webp,texture-steel-01,art/source/texture-steel-01.jpg,AI 產圖（Nano Banana，經 Google Antigravity CLI）,依 Google 服務條款,https://policies.google.com/terms,裁切、縮放
+public/assets/fonts/BarlowCondensed-Medium.ttf,font-barlow-condensed,https://github.com/google/fonts/tree/main/ofl/barlowcondensed,The Barlow Project Authors,SIL OFL 1.1,https://openfontlicense.org,無
+public/assets/fonts/BarlowCondensed-SemiBold.ttf,font-barlow-condensed,https://github.com/google/fonts/tree/main/ofl/barlowcondensed,The Barlow Project Authors,SIL OFL 1.1,https://openfontlicense.org,無
+art/samples/a1-map-*.png,map-sample,https://github.com/nvkelso/natural-earth-vector,Natural Earth,公有領域,https://www.naturalearthdata.com/about/terms-of-use/,投影、切割為 1936 年國界、上色
+public/map.json,map-data,https://github.com/nvkelso/natural-earth-vector,Natural Earth,公有領域,https://www.naturalearthdata.com/about/terms-of-use/,投影、切割為 1936 年國界、分割省份；人口與設施為估計值
+public/map/ids.png,map-ids,https://github.com/nvkelso/natural-earth-vector,Natural Earth,公有領域,https://www.naturalearthdata.com/about/terms-of-use/,點陣化為省份編號
+public/map/coast.webp,map-coast,https://github.com/nvkelso/natural-earth-vector,Natural Earth,公有領域,https://www.naturalearthdata.com/about/terms-of-use/,計算海岸距離
+public/map/shade.webp,map-shade,https://coastwatch.pfeg.noaa.gov/erddap/griddap/etopo180.html,NOAA（ETOPO1）,公有領域,https://www.ncei.noaa.gov/products/etopo-global-relief-model,計算山體陰影
+public/map/height.webp,map-height,https://coastwatch.pfeg.noaa.gov/erddap/griddap/etopo180.html,NOAA（ETOPO1）,公有領域,https://www.ncei.noaa.gov/products/etopo-global-relief-model,高度與海深合併
+public/map/cover.webp,map-cover,https://coastwatch.pfeg.noaa.gov/erddap/griddap/etopo180.html,NOAA（ETOPO1）,公有領域,https://www.ncei.noaa.gov/products/etopo-global-relief-model,依高度與手繪範圍推定植被
+public/assets/map/icon-port.svg,icon-port,原創 SVG,Claude Code,專案自有,,無
+public/assets/map/icon-hub.svg,icon-hub,原創 SVG,Claude Code,專案自有,,無
+public/assets/map/icon-airbase.svg,icon-airbase,原創 SVG,Claude Code,專案自有,,無
+public/assets/map/icon-fort.svg,icon-fort,原創 SVG,Claude Code,專案自有,,無
+public/assets/fonts/NotoSerifTC-Bold.woff,font-noto-tc,https://github.com/notofonts/noto-cjk,Google、Adobe,SIL OFL 1.1,https://openfontlicense.org,取用字子集並固定字重
+public/assets/fonts/NotoSansTC-Regular.woff,font-noto-tc,https://github.com/notofonts/noto-cjk,Google、Adobe,SIL OFL 1.1,https://openfontlicense.org,取用字子集並固定字重
+public/assets/fonts/NotoSansTC-SemiBold.woff,font-noto-tc,https://github.com/notofonts/noto-cjk,Google、Adobe,SIL OFL 1.1,https://openfontlicense.org,取用字子集並固定字重
+public/assets/textures/texture-paper.webp,texture-paper-01,art/source/texture-paper-01.jpg,AI 產圖（Nano Banana，經 Google Antigravity CLI）,依 Google 服務條款,https://policies.google.com/terms,裁切、縮放
+public/assets/textures/texture-forest.webp,texture-forest-01,art/source/texture-forest-01.jpg,AI 產圖（Nano Banana，經 Google Antigravity CLI）,依 Google 服務條款,https://policies.google.com/terms,裁切、縮放
+public/assets/textures/texture-marsh.webp,texture-marsh-01,art/source/texture-marsh-01.jpg,AI 產圖（Nano Banana，經 Google Antigravity CLI）,依 Google 服務條款,https://policies.google.com/terms,裁切、縮放
+public/assets/textures/texture-desert.webp,texture-desert-01,art/source/texture-desert-01.jpg,AI 產圖（Nano Banana，經 Google Antigravity CLI）,依 Google 服務條款,https://policies.google.com/terms,裁切、縮放
+src/ui/game/icons.ts,ui-icons-95,本專案,本專案（原創 SVG 線條圖示）,專案自有,,95 個介面圖示
+src/ui/game/flags.ts,flags-35,本專案,本專案（依 1936 年國旗的公共領域設計簡化重繪）,專案自有,,35 面國旗，省略徽章細節
+src/ui/map/units.ts,unit-symbols-14,本專案,本專案（原創 SVG 線條圖示）,專案自有,,13 種兵種與軍團標誌，含縮小時的簡化版
+public/assets/portraits/ger-fascist.webp,ger-fascist,使用者提供,待補,來源待補,,裁切為 312×420、灰階、淡暖色與紙紋
+public/assets/portraits/ger-democratic.webp,ger-democratic,使用者提供,待補,來源待補,,裁切為 312×420、灰階、淡暖色與紙紋
+public/assets/portraits/ger-communist.webp,ger-communist,使用者提供,待補,來源待補,,裁切為 312×420、灰階、淡暖色與紙紋
+public/assets/portraits/ger-neutral.webp,ger-neutral,使用者提供,待補,來源待補,,裁切為 312×420、灰階、淡暖色與紙紋
+public/assets/portraits/eng-democratic.webp,eng-democratic,使用者提供,待補,來源待補,,裁切為 312×420、灰階、淡暖色與紙紋
+public/assets/portraits/eng-communist.webp,eng-communist,使用者提供,待補,來源待補,,裁切為 312×420、灰階、淡暖色與紙紋
+public/assets/portraits/eng-fascist.webp,eng-fascist,使用者提供,待補,來源待補,,裁切為 312×420、灰階、淡暖色與紙紋
+public/assets/portraits/eng-neutral.webp,eng-neutral,使用者提供,待補,來源待補,,裁切為 312×420、灰階、淡暖色與紙紋
+public/assets/portraits/fra-democratic.webp,fra-democratic,使用者提供,待補,來源待補,,裁切為 312×420、灰階、淡暖色與紙紋
+public/assets/portraits/fra-communist.webp,fra-communist,使用者提供,待補,來源待補,,裁切為 312×420、灰階、淡暖色與紙紋
+public/assets/portraits/fra-fascist.webp,fra-fascist,使用者提供,待補,來源待補,,裁切為 312×420、灰階、淡暖色與紙紋
+public/assets/portraits/fra-neutral.webp,fra-neutral,使用者提供,待補,來源待補,,裁切為 312×420、灰階、淡暖色與紙紋
+public/assets/portraits/ita-fascist.webp,ita-fascist,使用者提供,待補,來源待補,,裁切為 312×420、灰階、淡暖色與紙紋
+public/assets/portraits/ita-democratic.webp,ita-democratic,使用者提供,待補,來源待補,,裁切為 312×420、灰階、淡暖色與紙紋
+public/assets/portraits/ita-communist.webp,ita-communist,使用者提供,待補,來源待補,,裁切為 312×420、灰階、淡暖色與紙紋
+public/assets/portraits/ita-neutral.webp,ita-neutral,使用者提供,待補,來源待補,,裁切為 312×420、灰階、淡暖色與紙紋
+public/assets/portraits/sov-communist.webp,sov-communist,使用者提供,待補,來源待補,,裁切為 312×420、灰階、淡暖色與紙紋
+public/assets/portraits/sov-democratic.webp,sov-democratic,使用者提供,待補,來源待補,,裁切為 312×420、灰階、淡暖色與紙紋
+public/assets/portraits/sov-fascist.webp,sov-fascist,使用者提供,待補,來源待補,,裁切為 312×420、灰階、淡暖色與紙紋
+public/assets/portraits/sov-neutral.webp,sov-neutral,使用者提供,待補,來源待補,,裁切為 312×420、灰階、淡暖色與紙紋
+public/assets/events/event-march.webp,event-march,art/source/event-march.jpg,AI 產圖（Nano Banana，經 Google Antigravity CLI）,依 Google 服務條款,https://policies.google.com/terms,裁切、縮放
+public/assets/events/event-cabinet.webp,event-cabinet,art/source/event-cabinet.jpg,AI 產圖（Nano Banana，經 Google Antigravity CLI）,依 Google 服務條款,https://policies.google.com/terms,裁切、縮放
+public/assets/events/event-street.webp,event-street,art/source/event-street.jpg,AI 產圖（Nano Banana，經 Google Antigravity CLI）,依 Google 服務條款,https://policies.google.com/terms,裁切、縮放
+public/assets/events/event-train.webp,event-train,art/source/event-train.jpg,AI 產圖（Nano Banana，經 Google Antigravity CLI）,依 Google 服務條款,https://policies.google.com/terms,裁切、縮放
+public/assets/events/event-crowd.webp,event-crowd,art/source/event-crowd.jpg,AI 產圖（Nano Banana，經 Google Antigravity CLI）,依 Google 服務條款,https://policies.google.com/terms,裁切、縮放
+public/assets/events/event-table.webp,event-table,art/source/event-table.jpg,AI 產圖（Nano Banana，經 Google Antigravity CLI）,依 Google 服務條款,https://policies.google.com/terms,裁切、縮放
+public/assets/events/event-harbor.webp,event-harbor,art/source/event-harbor.jpg,AI 產圖（Nano Banana，經 Google Antigravity CLI）,依 Google 服務條款,https://policies.google.com/terms,裁切、縮放
+public/assets/events/event-snow.webp,event-snow,art/source/event-snow.jpg,AI 產圖（Nano Banana，經 Google Antigravity CLI）,依 Google 服務條款,https://policies.google.com/terms,裁切、縮放
+public/assets/events/event-desert.webp,event-desert,art/source/event-desert.jpg,AI 產圖（Nano Banana，經 Google Antigravity CLI）,依 Google 服務條款,https://policies.google.com/terms,裁切、縮放
+public/assets/music/peace-1.ogg,Royal Coupling,https://incompetech.com/music/royalty-free/mp3-royaltyfree/Royal%20Coupling.mp3,Kevin MacLeod (incompetech.com),CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,去頭尾靜音、調整音量、轉檔為 Ogg Vorbis
+public/assets/music/peace-2.ogg,Serene,https://incompetech.com/music/royalty-free/mp3-royaltyfree/Serene.mp3,Kevin MacLeod (incompetech.com),CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,去頭尾靜音、調整音量、轉檔為 Ogg Vorbis
+public/assets/music/peace-3.ogg,Water Lily,https://incompetech.com/music/royalty-free/mp3-royaltyfree/Water%20Lily.mp3,Kevin MacLeod (incompetech.com),CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,去頭尾靜音、調整音量、轉檔為 Ogg Vorbis
+public/assets/music/tense-1.ogg,Oppressive Gloom,https://incompetech.com/music/royalty-free/mp3-royaltyfree/Oppressive%20Gloom.mp3,Kevin MacLeod (incompetech.com),CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,去頭尾靜音、調整音量、轉檔為 Ogg Vorbis
+public/assets/music/tense-2.ogg,Impending Boom,https://incompetech.com/music/royalty-free/mp3-royaltyfree/Impending%20Boom.mp3,Kevin MacLeod (incompetech.com),CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,去頭尾靜音、調整音量、轉檔為 Ogg Vorbis
+public/assets/music/tense-3.ogg,Gloom Horizon,https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gloom%20Horizon.mp3,Kevin MacLeod (incompetech.com),CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,去頭尾靜音、調整音量、轉檔為 Ogg Vorbis
+public/assets/music/war-1.ogg,Five Armies,https://incompetech.com/music/royalty-free/mp3-royaltyfree/Five%20Armies.mp3,Kevin MacLeod (incompetech.com),CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,去頭尾靜音、調整音量、轉檔為 Ogg Vorbis
+public/assets/music/war-2.ogg,Clenched Teeth,https://incompetech.com/music/royalty-free/mp3-royaltyfree/Clenched%20Teeth.mp3,Kevin MacLeod (incompetech.com),CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,去頭尾靜音、調整音量、轉檔為 Ogg Vorbis
+public/assets/music/war-3.ogg,Full On,https://incompetech.com/music/royalty-free/mp3-royaltyfree/Full%20On.mp3,Kevin MacLeod (incompetech.com),CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,去頭尾靜音、調整音量、轉檔為 Ogg Vorbis
+public/assets/music/victory-1.ogg,Thaxted,https://incompetech.com/music/royalty-free/mp3-royaltyfree/Thaxted.mp3,Kevin MacLeod (incompetech.com)；原曲 Gustav Holst,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,去頭尾靜音、調整音量、轉檔為 Ogg Vorbis
+public/assets/music/victory-2.ogg,Second Coming - no percussion,https://incompetech.com/music/royalty-free/mp3-royaltyfree/Second%20Coming%20-%20no%20percussion.mp3,Kevin MacLeod (incompetech.com),CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,去頭尾靜音、調整音量、轉檔為 Ogg Vorbis
+public/assets/music/victory-3.ogg,Procession of the King,https://incompetech.com/music/royalty-free/mp3-royaltyfree/Procession%20of%20the%20King.mp3,Kevin MacLeod (incompetech.com),CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,去頭尾靜音、調整音量、轉檔為 Ogg Vorbis
+public/assets/music/defeat-1.ogg,Funeral March for Brass,https://incompetech.com/music/royalty-free/mp3-royaltyfree/Funeral%20March%20for%20Brass.mp3,Kevin MacLeod (incompetech.com),CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,去頭尾靜音、調整音量、轉檔為 Ogg Vorbis
+public/assets/music/defeat-2.ogg,Dark Times,https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dark%20Times.mp3,Kevin MacLeod (incompetech.com),CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,去頭尾靜音、調整音量、轉檔為 Ogg Vorbis
+public/assets/music/defeat-3.ogg,For the Fallen,https://incompetech.com/music/royalty-free/mp3-royaltyfree/For%20the%20Fallen.mp3,Kevin MacLeod (incompetech.com),CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,去頭尾靜音、調整音量、轉檔為 Ogg Vorbis
+public/assets/scenarios/1939.json,scenario-1939,tools/sim/scenario.ts,本專案,原創,,由歷史模式推演產生的開局狀態
