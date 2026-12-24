@@ -1,4 +1,4 @@
-﻿檔案,素材編號,來源網址,作者,授權,授權連結,修改內容
+檔案,素材編號,來源網址,作者,授權,授權連結,修改內容
 public/assets/focus/focus-factory.webp,focus-sheet-01,art/source/focus-sheet-01.jpg,AI 產圖（Nano Banana，經 Google Antigravity CLI）,依 Google 服務條款,https://policies.google.com/terms,去背、切割、縮放
 public/assets/focus/focus-helmet.webp,focus-sheet-01,art/source/focus-sheet-01.jpg,AI 產圖（Nano Banana，經 Google Antigravity CLI）,依 Google 服務條款,https://policies.google.com/terms,去背、切割、縮放
 public/assets/focus/focus-rifles.webp,focus-sheet-01,art/source/focus-sheet-01.jpg,AI 產圖（Nano Banana，經 Google Antigravity CLI）,依 Google 服務條款,https://policies.google.com/terms,去背、切割、縮放
@@ -14,9 +14,12 @@ public/assets/fonts/BarlowCondensed-SemiBold.ttf,font-barlow-condensed,https://g
 art/samples/a1-map-*.png,map-sample,https://github.com/nvkelso/natural-earth-vector,Natural Earth,公有領域,https://www.naturalearthdata.com/about/terms-of-use/,投影、切割為 1936 年國界、上色
 public/map.json,map-data,https://github.com/nvkelso/natural-earth-vector,Natural Earth,公有領域,https://www.naturalearthdata.com/about/terms-of-use/,投影、切割為 1936 年國界、分割省份；人口與設施為估計值
 public/map/ids.png,map-ids,https://github.com/nvkelso/natural-earth-vector,Natural Earth,公有領域,https://www.naturalearthdata.com/about/terms-of-use/,點陣化為省份編號
+public/map/ids2.png,map-ids-asia,https://github.com/nvkelso/natural-earth-vector,Natural Earth,公有領域,https://www.naturalearthdata.com/about/terms-of-use/,亞太區塊：點陣化為省份編號
 public/map/coast.webp,map-coast,https://github.com/nvkelso/natural-earth-vector,Natural Earth,公有領域,https://www.naturalearthdata.com/about/terms-of-use/,計算海岸距離
 public/map/shade.webp,map-shade,https://coastwatch.pfeg.noaa.gov/erddap/griddap/etopo180.html,NOAA（ETOPO1）,公有領域,https://www.ncei.noaa.gov/products/etopo-global-relief-model,計算山體陰影
 public/map/height.webp,map-height,https://coastwatch.pfeg.noaa.gov/erddap/griddap/etopo180.html,NOAA（ETOPO1）,公有領域,https://www.ncei.noaa.gov/products/etopo-global-relief-model,高度與海深合併
+public/map/cover2.webp,map-cover-asia,https://coastwatch.pfeg.noaa.gov/erddap/griddap/etopo180.html,NOAA（ETOPO1）,公有領域,https://www.ncei.noaa.gov/products/etopo-global-relief-model,亞太區塊：依高度與手繪範圍推定植被
+public/map/relief2.webp,map-relief-asia,https://coastwatch.pfeg.noaa.gov/erddap/griddap/etopo180.html,NOAA（ETOPO1）,公有領域,https://www.ncei.noaa.gov/products/etopo-global-relief-model,亞太區塊：高度、海深與山影合併
 public/map/cover.webp,map-cover,https://coastwatch.pfeg.noaa.gov/erddap/griddap/etopo180.html,NOAA（ETOPO1）,公有領域,https://www.ncei.noaa.gov/products/etopo-global-relief-model,依高度與手繪範圍推定植被
 public/assets/map/icon-port.svg,icon-port,原創 SVG,Claude Code,專案自有,,無
 public/assets/map/icon-hub.svg,icon-hub,原創 SVG,Claude Code,專案自有,,無
@@ -32,26 +35,6 @@ public/assets/textures/texture-desert.webp,texture-desert-01,art/source/texture-
 src/ui/game/icons.ts,ui-icons-95,本專案,本專案（原創 SVG 線條圖示）,專案自有,,95 個介面圖示
 src/ui/game/flags.ts,flags-35,本專案,本專案（依 1936 年國旗的公共領域設計簡化重繪）,專案自有,,35 面國旗，省略徽章細節
 src/ui/map/units.ts,unit-symbols-14,本專案,本專案（原創 SVG 線條圖示）,專案自有,,13 種兵種與軍團標誌，含縮小時的簡化版
-public/assets/portraits/ger-fascist.webp,ger-fascist,使用者提供,待補,來源待補,,裁切為 312×420、灰階、淡暖色與紙紋
-public/assets/portraits/ger-democratic.webp,ger-democratic,使用者提供,待補,來源待補,,裁切為 312×420、灰階、淡暖色與紙紋
-public/assets/portraits/ger-communist.webp,ger-communist,使用者提供,待補,來源待補,,裁切為 312×420、灰階、淡暖色與紙紋
-public/assets/portraits/ger-neutral.webp,ger-neutral,使用者提供,待補,來源待補,,裁切為 312×420、灰階、淡暖色與紙紋
-public/assets/portraits/eng-democratic.webp,eng-democratic,使用者提供,待補,來源待補,,裁切為 312×420、灰階、淡暖色與紙紋
-public/assets/portraits/eng-communist.webp,eng-communist,使用者提供,待補,來源待補,,裁切為 312×420、灰階、淡暖色與紙紋
-public/assets/portraits/eng-fascist.webp,eng-fascist,使用者提供,待補,來源待補,,裁切為 312×420、灰階、淡暖色與紙紋
-public/assets/portraits/eng-neutral.webp,eng-neutral,使用者提供,待補,來源待補,,裁切為 312×420、灰階、淡暖色與紙紋
-public/assets/portraits/fra-democratic.webp,fra-democratic,使用者提供,待補,來源待補,,裁切為 312×420、灰階、淡暖色與紙紋
-public/assets/portraits/fra-communist.webp,fra-communist,使用者提供,待補,來源待補,,裁切為 312×420、灰階、淡暖色與紙紋
-public/assets/portraits/fra-fascist.webp,fra-fascist,使用者提供,待補,來源待補,,裁切為 312×420、灰階、淡暖色與紙紋
-public/assets/portraits/fra-neutral.webp,fra-neutral,使用者提供,待補,來源待補,,裁切為 312×420、灰階、淡暖色與紙紋
-public/assets/portraits/ita-fascist.webp,ita-fascist,使用者提供,待補,來源待補,,裁切為 312×420、灰階、淡暖色與紙紋
-public/assets/portraits/ita-democratic.webp,ita-democratic,使用者提供,待補,來源待補,,裁切為 312×420、灰階、淡暖色與紙紋
-public/assets/portraits/ita-communist.webp,ita-communist,使用者提供,待補,來源待補,,裁切為 312×420、灰階、淡暖色與紙紋
-public/assets/portraits/ita-neutral.webp,ita-neutral,使用者提供,待補,來源待補,,裁切為 312×420、灰階、淡暖色與紙紋
-public/assets/portraits/sov-communist.webp,sov-communist,使用者提供,待補,來源待補,,裁切為 312×420、灰階、淡暖色與紙紋
-public/assets/portraits/sov-democratic.webp,sov-democratic,使用者提供,待補,來源待補,,裁切為 312×420、灰階、淡暖色與紙紋
-public/assets/portraits/sov-fascist.webp,sov-fascist,使用者提供,待補,來源待補,,裁切為 312×420、灰階、淡暖色與紙紋
-public/assets/portraits/sov-neutral.webp,sov-neutral,使用者提供,待補,來源待補,,裁切為 312×420、灰階、淡暖色與紙紋
 public/assets/events/event-march.webp,event-march,art/source/event-march.jpg,AI 產圖（Nano Banana，經 Google Antigravity CLI）,依 Google 服務條款,https://policies.google.com/terms,裁切、縮放
 public/assets/events/event-cabinet.webp,event-cabinet,art/source/event-cabinet.jpg,AI 產圖（Nano Banana，經 Google Antigravity CLI）,依 Google 服務條款,https://policies.google.com/terms,裁切、縮放
 public/assets/events/event-street.webp,event-street,art/source/event-street.jpg,AI 產圖（Nano Banana，經 Google Antigravity CLI）,依 Google 服務條款,https://policies.google.com/terms,裁切、縮放
@@ -77,3 +60,414 @@ public/assets/music/defeat-1.ogg,Funeral March for Brass,https://incompetech.com
 public/assets/music/defeat-2.ogg,Dark Times,https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dark%20Times.mp3,Kevin MacLeod (incompetech.com),CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,去頭尾靜音、調整音量、轉檔為 Ogg Vorbis
 public/assets/music/defeat-3.ogg,For the Fallen,https://incompetech.com/music/royalty-free/mp3-royaltyfree/For%20the%20Fallen.mp3,Kevin MacLeod (incompetech.com),CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,去頭尾靜音、調整音量、轉檔為 Ogg Vorbis
 public/assets/scenarios/1939.json,scenario-1939,tools/sim/scenario.ts,本專案,原創,,由歷史模式推演產生的開局狀態
+public/assets/models/aa.glb,model-aa,使用者以 GPT 製作,專案使用者（OpenAI GPT 協助）,原創,,依 docs/3D-MODELS.md 規格製作，未修改
+public/assets/models/armtrain.glb,model-armtrain,使用者以 GPT 製作,專案使用者（OpenAI GPT 協助）,原創,,依 docs/3D-MODELS.md 規格製作，未修改
+public/assets/models/army.glb,model-army,使用者以 GPT 製作,專案使用者（OpenAI GPT 協助）,原創,,依 docs/3D-MODELS.md 規格製作，未修改
+public/assets/models/art.glb,model-art,使用者以 GPT 製作,專案使用者（OpenAI GPT 協助）,原創,,依 docs/3D-MODELS.md 規格製作，未修改
+public/assets/models/at.glb,model-at,使用者以 GPT 製作,專案使用者（OpenAI GPT 協助）,原創,,依 docs/3D-MODELS.md 規格製作，未修改
+public/assets/models/atank.glb,model-atank,使用者以 GPT 製作,專案使用者（OpenAI GPT 協助）,原創,,依 docs/3D-MODELS.md 規格製作，未修改
+public/assets/models/battlecruiser.glb,model-battlecruiser,使用者以 GPT 製作,專案使用者（OpenAI GPT 協助）,原創,,依 docs/3D-MODELS.md 規格製作，未修改
+public/assets/models/battleship.glb,model-battleship,使用者以 GPT 製作,專案使用者（OpenAI GPT 協助）,原創,,依 docs/3D-MODELS.md 規格製作，未修改
+public/assets/models/carrier.glb,model-carrier,使用者以 GPT 製作,專案使用者（OpenAI GPT 協助）,原創,,依 docs/3D-MODELS.md 規格製作，未修改
+public/assets/models/cas.glb,model-cas,使用者以 GPT 製作,專案使用者（OpenAI GPT 協助）,原創,,依 docs/3D-MODELS.md 規格製作，未修改
+public/assets/models/cav.glb,model-cav,使用者以 GPT 製作,專案使用者（OpenAI GPT 協助）,原創,,依 docs/3D-MODELS.md 規格製作，未修改
+public/assets/models/destroyer.glb,model-destroyer,使用者以 GPT 製作,專案使用者（OpenAI GPT 協助）,原創,,依 docs/3D-MODELS.md 規格製作，未修改
+public/assets/models/fighter.glb,model-fighter,使用者以 GPT 製作,專案使用者（OpenAI GPT 協助）,原創,,依 docs/3D-MODELS.md 規格製作，未修改
+public/assets/models/hcruiser.glb,model-hcruiser,使用者以 GPT 製作,專案使用者（OpenAI GPT 協助）,原創,,依 docs/3D-MODELS.md 規格製作，未修改
+public/assets/models/hfighter.glb,model-hfighter,使用者以 GPT 製作,專案使用者（OpenAI GPT 協助）,原創,,依 docs/3D-MODELS.md 規格製作，未修改
+public/assets/models/hq.glb,model-hq,使用者以 GPT 製作,專案使用者（OpenAI GPT 協助）,原創,,依 docs/3D-MODELS.md 規格製作，未修改
+public/assets/models/htank.glb,model-htank,使用者以 GPT 製作,專案使用者（OpenAI GPT 協助）,原創,,依 docs/3D-MODELS.md 規格製作，未修改
+public/assets/models/inf.glb,model-inf,使用者以 GPT 製作,專案使用者（OpenAI GPT 協助）,原創,,依 docs/3D-MODELS.md 規格製作，未修改
+public/assets/models/lcruiser.glb,model-lcruiser,使用者以 GPT 製作,專案使用者（OpenAI GPT 協助）,原創,,依 docs/3D-MODELS.md 規格製作，未修改
+public/assets/models/ltank.glb,model-ltank,使用者以 GPT 製作,專案使用者（OpenAI GPT 協助）,原創,,依 docs/3D-MODELS.md 規格製作，未修改
+public/assets/models/marine.glb,model-marine,使用者以 GPT 製作,專案使用者（OpenAI GPT 協助）,原創,,依 docs/3D-MODELS.md 規格製作，未修改
+public/assets/models/mech.glb,model-mech,使用者以 GPT 製作,專案使用者（OpenAI GPT 協助）,原創,,依 docs/3D-MODELS.md 規格製作，未修改
+public/assets/models/mot.glb,model-mot,使用者以 GPT 製作,專案使用者（OpenAI GPT 協助）,原創,,依 docs/3D-MODELS.md 規格製作，未修改
+public/assets/models/mountain.glb,model-mountain,使用者以 GPT 製作,專案使用者（OpenAI GPT 協助）,原創,,依 docs/3D-MODELS.md 規格製作，未修改
+public/assets/models/mtank.glb,model-mtank,使用者以 GPT 製作,專案使用者（OpenAI GPT 協助）,原創,,依 docs/3D-MODELS.md 規格製作，未修改
+public/assets/models/nav.glb,model-nav,使用者以 GPT 製作,專案使用者（OpenAI GPT 協助）,原創,,依 docs/3D-MODELS.md 規格製作，未修改
+public/assets/models/para.glb,model-para,使用者以 GPT 製作,專案使用者（OpenAI GPT 協助）,原創,,依 docs/3D-MODELS.md 規格製作，未修改
+public/assets/models/railgun.glb,model-railgun,使用者以 GPT 製作,專案使用者（OpenAI GPT 協助）,原創,,依 docs/3D-MODELS.md 規格製作，未修改
+public/assets/models/ranger.glb,model-ranger,使用者以 GPT 製作,專案使用者（OpenAI GPT 協助）,原創,,依 docs/3D-MODELS.md 規格製作，未修改
+public/assets/models/shtank.glb,model-shtank,使用者以 GPT 製作,專案使用者（OpenAI GPT 協助）,原創,,依 docs/3D-MODELS.md 規格製作，未修改
+public/assets/models/strat.glb,model-strat,使用者以 GPT 製作,專案使用者（OpenAI GPT 協助）,原創,,依 docs/3D-MODELS.md 規格製作，未修改
+public/assets/models/submarine.glb,model-submarine,使用者以 GPT 製作,專案使用者（OpenAI GPT 協助）,原創,,依 docs/3D-MODELS.md 規格製作，未修改
+public/assets/models/tac.glb,model-tac,使用者以 GPT 製作,專案使用者（OpenAI GPT 協助）,原創,,依 docs/3D-MODELS.md 規格製作，未修改
+public/assets/models/trans.glb,model-trans,使用者以 GPT 製作,專案使用者（OpenAI GPT 協助）,原創,,依 docs/3D-MODELS.md 規格製作，未修改
+public/assets/portraits/ger-fascist.webp,阿道夫·希特勒,https://commons.wikimedia.org/wiki/File:Hitler_portrait_crop_(cropped)(2).jpg,Heinrich Hoffmann,CC BY-SA 3.0 de,https://creativecommons.org/licenses/by-sa/3.0/de/deed.en,裁切、轉灰階、統一調色
+public/assets/portraits/ger-democratic.webp,康拉德·艾德諾,https://commons.wikimedia.org/wiki/File:Adenauer_Bouserath3.jpg,Peter Bouserath,CC BY-SA 3.0 de,https://creativecommons.org/licenses/by-sa/3.0/de/deed.en,裁切、轉灰階、統一調色
+public/assets/portraits/ger-communist.webp,恩斯特·台爾曼,https://commons.wikimedia.org/wiki/File:Pr%C3%A9sidence_du_Reich_Thalmann_Alt_Crop_Edit.png,Agence de presse Meurisse,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/ger-neutral.webp,威廉皇儲,https://commons.wikimedia.org/wiki/File:Kronprinz_Wilhelm_1._Leib-Husarenregiment.jpg,E. Bieber,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/eng-democratic.webp,史丹利·鮑德溫,https://commons.wikimedia.org/wiki/File:Stanley_Baldwin_1932.jpg,Bassano Ltd,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/eng-fascist.webp,奧斯瓦爾德·莫斯利,https://commons.wikimedia.org/wiki/File:Oswald_Mosley_MP_(3x4_cropped).jpg,Bassano Ltd,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/eng-communist.webp,哈里·波立特,https://commons.wikimedia.org/wiki/File:Pollitt_Portrait_(cropped).png,Howard Coster (1885–1959),CC0,http://creativecommons.org/publicdomain/zero/1.0/deed.en,裁切、轉灰階、統一調色
+public/assets/portraits/eng-neutral.webp,愛德華八世,https://commons.wikimedia.org/wiki/File:HRH_The_Prince_of_Wales_No_4_(HS85-10-36416).jpg,Freeland Studio,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/fra-democratic.webp,阿爾貝·薩羅,https://commons.wikimedia.org/wiki/File:Agence_Rol_-_Albert_Sarraut.jpg,Agence Rol,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/fra-communist.webp,莫里斯·多列士,https://commons.wikimedia.org/wiki/File:Maurice_Thorez_(1900-1964).jpg,Unknown author Unknown author,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/fra-fascist.webp,雅克·多里奧,https://commons.wikimedia.org/wiki/File:Jacques_Doriot_PPF.jpg,Anonymous Unknown author,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/fra-neutral.webp,菲利普·貝當,https://commons.wikimedia.org/wiki/File:P%C3%A9tain_-_portrait_photographique.jpg,Imprimerie Draeger à Montrouge en région parisienne,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/ita-fascist.webp,貝尼托·墨索里尼,https://commons.wikimedia.org/wiki/File:Mussolini_mezzobusto.jpg,Unknown,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/ita-democratic.webp,伊瓦諾埃·博諾米,https://commons.wikimedia.org/wiki/File:Ivanoe_Bonomi.jpg,George Grantham Bain,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/ita-communist.webp,帕爾米羅·陶里亞蒂,https://commons.wikimedia.org/wiki/File:Palmiro-Togliatti-00504708.jpg,Unknown photographer,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/ita-neutral.webp,維托里奧·埃馬努埃萊三世,https://commons.wikimedia.org/wiki/File:Vitorio_Emanuel_III_(cropped).jpg,Mario Nunes Vais,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/sov-communist.webp,約瑟夫·史達林,https://commons.wikimedia.org/wiki/File:StalinCropped1943.jpg,Franklin D. Roosevelt Library Public Domain Photographs,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/sov-democratic.webp,亞歷山大·克倫斯基,https://commons.wikimedia.org/wiki/File:Alexander_Kerensky_1917_Crop.jpg,Karl Bulla,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/sov-fascist.webp,康斯坦丁·羅扎耶夫斯基,https://commons.wikimedia.org/wiki/File:KonstantinVladimirovichRodzaevsky.jpg,Unknown author Unknown author,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/sov-neutral.webp,弗拉基米爾·基里洛維奇,https://commons.wikimedia.org/wiki/File:Grand-Duke-Vladimir-Kirillovich-of-Russia-in-Paris-142353660608.jpg,Unknown photographer,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-ger0.webp,亞爾馬·沙赫特,https://commons.wikimedia.org/wiki/File:Hjalmar_Schacht.jpg,"Bain News Service, publisher",Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-ger1.webp,康斯坦丁·馮·牛賴特,https://commons.wikimedia.org/wiki/File:KonstantinVonNeurath1933_(cropped).jpeg,Robert Sennecke,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-ger2.webp,弗里茨·托特,"https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1969-146-01,_Fritz_Todt.jpg",Röhn,CC BY-SA 3.0 de,https://creativecommons.org/licenses/by-sa/3.0/de/deed.en,裁切、轉灰階、統一調色
+public/assets/portraits/adv-ger3.webp,瓦爾特·馮克,"https://commons.wikimedia.org/wiki/File:Walther_Funk,_portrait.jpg",Robert Röhr,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-ger4.webp,魯茨·什未林·馮·科洛希克,https://commons.wikimedia.org/wiki/File:Ludwig_Schwerin_von_Krosigk.jpg,Robert Sennecke,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-ger5.webp,路德維希·貝克,https://commons.wikimedia.org/wiki/File:Ludwig_Beck_1936_(3x4_cropped)_(2).jpg,Unknown author Unknown author,CC BY-SA 3.0 de,https://creativecommons.org/licenses/by-sa/3.0/de/deed.en,裁切、轉灰階、統一調色、模糊納粹徽章
+public/assets/portraits/adv-ger7.webp,奧托·布朗,https://commons.wikimedia.org/wiki/File:Otto_Braun_1932_(Landtag)_Edit.jpg,Free State of Prussia,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-ger9.webp,瓦爾特·烏布利希,"https://commons.wikimedia.org/wiki/File:Opvolger_van_Pieck,_Walter_Ulbricht,_Bestanddeelnr_911-5926_(cropped).jpg",Anefo,CC0,http://creativecommons.org/publicdomain/zero/1.0/deed.en,裁切、轉灰階、統一調色
+public/assets/portraits/adv-ger26.webp,海因茨·古德林,https://commons.wikimedia.org/wiki/File:Heinz_Guderian_portrait_(cropped).jpg,Unknown author Unknown author,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色、模糊納粹徽章
+public/assets/portraits/adv-ger27.webp,威廉·馬沙爾,"https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-2008-0812-500,_Wilhelm_Marschall.jpg",Unknown Unknown,CC BY-SA 3.0 de,https://creativecommons.org/licenses/by-sa/3.0/de/deed.en,裁切、轉灰階、統一調色、模糊納粹徽章
+public/assets/portraits/adv-ger28.webp,赫爾穆特·維爾貝格,https://commons.wikimedia.org/wiki/File:Half-Jew_General_Helmut_Wilberg.jpg,Unknown author Unknown author,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-ger29.webp,維爾納·馮·弗里奇,https://commons.wikimedia.org/wiki/File:Werner_von_Fritsch_(cropped)(2).jpg,"Nakonz, Max",CC BY-SA 3.0 de,https://creativecommons.org/licenses/by-sa/3.0/de/deed.en,裁切、轉灰階、統一調色
+public/assets/portraits/adv-ger30.webp,弗朗茨·哈爾德,"https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1970-052-08,_Franz_Halder.jpg",Unknown author Unknown author,CC BY-SA 3.0 de,https://creativecommons.org/licenses/by-sa/3.0/de/deed.en,裁切、轉灰階、統一調色
+public/assets/portraits/adv-ger31.webp,埃里希·馮·曼施坦因,"https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H01757,_Erich_von_Manstein.jpg",Unknown.,CC BY-SA 3.0 de,https://creativecommons.org/licenses/by-sa/3.0/de/deed.en,裁切、轉灰階、統一調色、模糊納粹徽章
+public/assets/portraits/adv-ger32.webp,埃里希·雷德爾,"https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1980-128-63,_Erich_Raeder_(cropped)(b).jpg",Ernst Sandau Jr.,CC BY-SA 3.0 de,https://creativecommons.org/licenses/by-sa/3.0/de/deed.en,裁切、轉灰階、統一調色、模糊納粹徽章
+public/assets/portraits/adv-ger33.webp,卡爾·鄧尼茨,"https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1976-127-06A,_Karl_D%C3%B6nitz_(cropped)(3)_(cropped).jpg",Unknown Unknown,CC BY-SA 3.0 de,https://creativecommons.org/licenses/by-sa/3.0/de/deed.en,裁切、轉灰階、統一調色、模糊納粹徽章
+public/assets/portraits/adv-ger34.webp,漢斯·耶順內克,https://commons.wikimedia.org/wiki/File:Orders_issued_by_Hermann_Goring_for_German_troops_(3x4_cropped)(b).jpg,Eitel Lange,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色、模糊納粹徽章
+public/assets/portraits/adv-ger35.webp,瓦爾特·威弗,"https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_141-1941,_Walther_Wever.jpg",Unknown Unknown,CC BY-SA 3.0 de,https://creativecommons.org/licenses/by-sa/3.0/de/deed.en,裁切、轉灰階、統一調色、模糊納粹徽章
+public/assets/portraits/adv-eng0.webp,內維爾·張伯倫,https://commons.wikimedia.org/wiki/File:Neville-Chamberlain.jpg,Bassano Ltd,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-eng1.webp,溫斯頓·邱吉爾,https://commons.wikimedia.org/wiki/File:Sir_Winston_Churchill_-_19086236948_(restored).jpg,Flickr : Sir Winston Churchill,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-eng2.webp,安東尼·艾登,https://commons.wikimedia.org/wiki/File:Anthony_Eden_(retouched).jpg,Walter Stoneman,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-eng3.webp,歐內斯特·貝文,https://commons.wikimedia.org/wiki/File:Ernest_Bevin_MP.jpg,Howard Coster,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-eng4.webp,比弗布魯克勳爵,"https://commons.wikimedia.org/wiki/File:Max_Aitken,_Lord_Beaverbrook_cropped.jpg","M. S. Kay, Bolton",Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-eng5.webp,約翰·安德森,"https://commons.wikimedia.org/wiki/File:John_Anderson,_1st_Viscount_Waverley,_in_1943.jpg",Elliott & Fry,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-eng6.webp,亨利·蒂澤德,"https://commons.wikimedia.org/wiki/File:Sir_Henry_Tizard,_KCB,_AFC,_FRS_-_IWM_ART_LD_5581.jpg",Bernard Hailstone,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-eng7.webp,克萊曼·艾德禮,https://commons.wikimedia.org/wiki/File:Person_attlee2.jpg,Presumably Yousuf Karsh,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-eng27.webp,巴塞爾·李德哈特,https://commons.wikimedia.org/wiki/File:Basil_Liddell_Hart.jpg,Bassano Ltd,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-eng28.webp,赫伯特·里奇蒙,https://commons.wikimedia.org/wiki/File:Herbert_Richmond_by_Wilfrid_de_Glehn.jpg,Wilfrid de Glehn,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-eng29.webp,約翰·斯萊瑟,https://commons.wikimedia.org/wiki/File:Air_Marshal_Sir_John_Slessor.jpg,Flying Officer Stannus. Royal Air Force official photographer,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-eng31.webp,約翰·戈特,"https://commons.wikimedia.org/wiki/File:General_the_Viscount_Gort_Vc,_Gcb,_Cbe,_Dso,_Mvo,_Mc_Art.IWMARTLD730.jpg",Reginald Grenville Eves,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-eng32.webp,艾倫·布魯克,"https://commons.wikimedia.org/wiki/File:General_Sir_Alan_Brooke,_Chief_of_General_Staff,_1942_TR153_-_Cropped.jpg",War Office official photographer,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-eng33.webp,厄恩利·查特菲爾德,https://commons.wikimedia.org/wiki/File:Ernle_Chatfield_1933.jpg,Planet News / Agence Mondial,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-eng34.webp,達德利·龐德,https://commons.wikimedia.org/wiki/File:SirDudleyPound.jpg,Bassano,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-eng35.webp,安德魯·康寧漢,https://commons.wikimedia.org/wiki/File:Andrew_Cunningham_1947.jpg,Yousuf Karsh,CC BY-SA 3.0 nl,https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en,裁切、轉灰階、統一調色
+public/assets/portraits/adv-eng36.webp,愛德華·艾林頓,https://commons.wikimedia.org/wiki/File:Marshal_of_the_RAF_Sir_Edward_Ellington.jpg,Unknown author Unknown author,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-eng37.webp,休·道丁,https://commons.wikimedia.org/wiki/File:Hugh_Dowding.jpg,Ministry of Information official photographer,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-fra0.webp,萊昂·布魯姆,https://commons.wikimedia.org/wiki/File:L%C3%A9on_Blum_en_1936.jpg,Bulletin municipal de la ville de Toulouse,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-fra1.webp,愛德華·達拉第,https://commons.wikimedia.org/wiki/File:%C3%89douard_Daladier.jpg,Henri Manuel,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-fra2.webp,保羅·雷諾,https://commons.wikimedia.org/wiki/File:Paul_Reynaud_1933.jpg,Agence de presse Mondial Photo-Presse,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-fra3.webp,喬治·芒代爾,https://commons.wikimedia.org/wiki/File:Georges_Mandel.jpg,Anonymous Unknown author (Keystone-France),Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-fra4.webp,拉烏爾·多特里,https://commons.wikimedia.org/wiki/File:Dautry_1928.jpg,Photographie de presse de l'agence Meurisse,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-fra5.webp,讓·莫內,https://commons.wikimedia.org/wiki/File:Jean_Monnet_1967.jpg,Christian Lambiotte / European Commission,CC BY 4.0,https://creativecommons.org/licenses/by/4.0,裁切、轉灰階、統一調色
+public/assets/portraits/adv-fra6.webp,伊雷娜·約里奧-居禮,https://commons.wikimedia.org/wiki/File:Ir%C3%A8ne_Joliot-Curie_working_in_1925_(cropped).jpg,Unknown author Unknown author,CC BY 4.0,https://creativecommons.org/licenses/by/4.0,裁切、轉灰階、統一調色
+public/assets/portraits/adv-fra9.webp,夏爾·莫拉斯,https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_Maurras_by_Studio_Harcourt_1937_(3x4_cropped).jpg,Studio Harcourt,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-fra10.webp,卡米耶·肖當,https://commons.wikimedia.org/wiki/File:Camille_Chautemps_(1885-1963).jpg,Unknown author Unknown author,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-fra11.webp,皮埃爾·科特,https://commons.wikimedia.org/wiki/File:Pierre_Cot-1928.jpg,Agence de presse Meurisse,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-fra27.webp,夏爾·戴高樂,https://commons.wikimedia.org/wiki/File:De_Gaulle-OWI_(cropped)_(c)(2).jpg,"Office of War Information, Overseas Picture Division. [1] The image prefix (LC-USW3) at the Library of Congress image...",Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-fra28.webp,拉烏爾·卡斯泰,https://commons.wikimedia.org/wiki/File:Amiral-Raoul-Castex_1.jpg,Photo Archives Marine Nationale,CC0,http://creativecommons.org/publicdomain/zero/1.0/deed.en,裁切、轉灰階、統一調色
+public/assets/portraits/adv-fra29.webp,約瑟夫·維耶曼,https://commons.wikimedia.org/wiki/File:Joseph_Vuillemin_1925.jpg,Agence de presse Meurisse,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-fra30.webp,莫里斯·甘末林,https://commons.wikimedia.org/wiki/File:Gamelin_september_1939.jpg,John Arthur Hampton,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-fra31.webp,馬克西姆·魏剛,https://commons.wikimedia.org/wiki/File:Maxime_Weygand_-_portrait_en_pied_(cropped)_(2)(b).jpg,Unknown author Unknown author,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-fra32.webp,阿方斯·喬治,https://commons.wikimedia.org/wiki/File:G%C3%A9n%C3%A9ral_Alphonse_Georges_(cropped).jpg,Unknown author Unknown author,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-fra34.webp,弗朗索瓦·達爾朗,https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Darlan.jpg,Anonymous Unknown author,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-fra36.webp,維克托·德南,https://commons.wikimedia.org/wiki/File:Victor_Denain.jpg,Anonymous Unknown author,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-ita0.webp,加萊阿佐·齊亞諾,https://commons.wikimedia.org/wiki/File:Galeazzo_Ciano01.jpg,Unknown author Unknown author,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-ita1.webp,迪諾·格蘭迪,https://commons.wikimedia.org/wiki/File:Conte_Dino_Grandi_(cropped).png,Herbert Vandyk,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-ita2.webp,朱塞佩·博塔伊,https://commons.wikimedia.org/wiki/File:Bottai_37.jpg,Ghitta Carell,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-ita3.webp,阿爾貝托·貝內杜切,https://commons.wikimedia.org/wiki/File:Alberto_Beneduce.jpg,Unknown author Unknown author,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-ita5.webp,古列爾莫·馬可尼,https://commons.wikimedia.org/wiki/File:Guglielmo_Marconi.jpg,Pach Brothers,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-ita6.webp,費利切·瓜爾內里,https://commons.wikimedia.org/wiki/File:Felice_Guarneri.jpg,Unknown author Unknown author,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-ita9.webp,翁貝托王儲,"https://commons.wikimedia.org/wiki/File:Umberto_II,_1944.jpg","Tanner (Capt), War Office official photographer",Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-ita10.webp,卡洛·斯福爾扎,https://commons.wikimedia.org/wiki/File:Carlo_Sforza_1921.jpg,Agence de presse Meurisse,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-ita26.webp,費德里科·巴伊斯特羅基,https://commons.wikimedia.org/wiki/File:Federico_Baistrocchi.jpg,Unknown author Unknown author,CC BY 3.0 it,https://creativecommons.org/licenses/by/3.0/it/deed.en,裁切、轉灰階、統一調色
+public/assets/portraits/adv-ita28.webp,阿梅代奧·梅科齊,https://commons.wikimedia.org/wiki/File:Mecozzi_Amedeo.png,AAVV,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-ita29.webp,彼得羅·巴多格里奧,https://commons.wikimedia.org/wiki/File:Pietro_Badoglio_3.jpg,Unknown author Unknown author,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-ita32.webp,多梅尼科·卡瓦尼亞里,https://commons.wikimedia.org/wiki/File:Domenico_Cavagnari_(1876-1966).jpg,Unknown author Unknown author,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-ita33.webp,安傑洛·伊亞基諾,https://commons.wikimedia.org/wiki/File:Angelo_Iachino.jpg,unattributed,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-ita34.webp,朱塞佩·瓦萊,https://commons.wikimedia.org/wiki/File:Generale_giuseppe_valle.jpg,Unknown author Unknown author,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-ita35.webp,弗朗切斯科·普里科洛,https://commons.wikimedia.org/wiki/File:Francesco_Pricolo.jpg,Unknown Italian Photographers,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-sov0.webp,維亞切斯拉夫·莫洛托夫,https://commons.wikimedia.org/wiki/File:V.M._Molotov_TASS_Portrait_Trim_Edit_Crop.jpg,G. Weil for TASS,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-sov1.webp,謝爾戈·奧爾忠尼啟則,https://commons.wikimedia.org/wiki/File:Sergo_Ordzhonikidze_in_Uniform.jpg,G.K. Ordzhonikidze,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-sov2.webp,拉扎爾·卡岡諾維奇,https://commons.wikimedia.org/wiki/File:L.M._Kaganovich_TASS_Portrait_Trim_Edit_(cropped).jpg,G. Weil for TASS,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-sov3.webp,馬克西姆·李維諾夫,https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC_%D0%9B%D0%B8%D1%82%D0%B2%D0%B8%D0%BD%D0%BE%D0%B2_(1946).jpg,Михаил Дубнов / ТАСС,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-sov4.webp,米哈伊爾·加里寧,https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB_%D0%9A%D0%B0%D0%BB%D0%B8%D0%BD%D0%B8%D0%BD_(1940).jpg,Fyodor Kislov / TASS,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-sov5.webp,尼古拉·沃茲涅先斯基,https://commons.wikimedia.org/wiki/File:Nikolai_Voznesensky_Weil_Portrait.jpg,G. Weil,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-sov6.webp,鮑里斯·萬尼科夫,https://commons.wikimedia.org/wiki/File:Boris_Lvovich_Vannikov_portrait.jpg,Unknown author Unknown author,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-sov7.webp,彼得·卡皮察,https://commons.wikimedia.org/wiki/File:Pyotr_Kapitsa_1930s.jpg,Unknown (Mondadori Publishers),Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-sov8.webp,尼古拉·布哈林,https://commons.wikimedia.org/wiki/File:N.I._Bukharin_(1888-1938)_Crop.jpg,Unknown author Unknown author,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-sov9.webp,阿納斯塔斯·米高揚,https://commons.wikimedia.org/wiki/File:A.I._Mikoyan_TASS_Portrait_Trim_Edit_(cropped).jpg,G. Weil for TASS,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-sov26.webp,米哈伊爾·圖哈切夫斯基,https://commons.wikimedia.org/wiki/File:Mikhail_Tukhachevsky.jpg,Unknown author Unknown author,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-sov27.webp,伊凡·伊薩科夫,"https://commons.wikimedia.org/wiki/File:Admiral_Ivan_Isakov,_March_1945.jpg",Unknown author Unknown author,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-sov28.webp,亞歷山大·諾維科夫,"https://commons.wikimedia.org/wiki/File:Alexander_Novikov,_1943.jpg",Unknown author Unknown author,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/adv-sov30.webp,鮑里斯·沙波什尼科夫,https://commons.wikimedia.org/wiki/File:Boris_Shaposhnikov_02.jpg,Unknown author Unknown author,CC BY 4.0,https://creativecommons.org/licenses/by/4.0,裁切、轉灰階、統一調色
+public/assets/portraits/adv-sov31.webp,格奧爾基·朱可夫,https://commons.wikimedia.org/wiki/File:%D0%93%D0%B5%D0%BE%D1%80%D0%B3%D0%B8%D0%B9_%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_%D0%96%D1%83%D0%BA%D0%BE%D0%B2_%D0%B2_%D0%B2%D0%BE%D0%B5%D0%BD%D0%BD%D0%BE%D0%B9_%D1%84%D0%BE%D1%80%D0%BC%D0%B5_(cropped).jpg,не указан,CC BY 4.0,https://creativecommons.org/licenses/by/4.0,裁切、轉灰階、統一調色
+public/assets/portraits/adv-sov34.webp,雅科夫·阿爾克斯尼斯,https://commons.wikimedia.org/wiki/File:Yakov_Alksnis_1934.jpg,"Poll, Willem van de",CC BY-SA 3.0 nl,https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en,裁切、轉灰階、統一調色
+public/assets/portraits/adv-sov35.webp,雅科夫·斯穆什克維奇,https://commons.wikimedia.org/wiki/File:Yakov_Smushkevich_(cropped).jpg,Unknown author Unknown author,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/gen-ger-01.webp,格爾德·馮·倫德施泰特,"https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-S37772,_Gerd_v._Rundstedt_(cropped).jpg",Unknown Unknown,CC BY-SA 3.0 de,https://creativecommons.org/licenses/by-sa/3.0/de/deed.en,裁切、轉灰階、統一調色
+public/assets/portraits/gen-ger-02.webp,費多爾·馮·博克,"https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1977-120-11,_Fedor_von_Bock_(cropped).jpg",Unknown author Unknown author,CC BY-SA 3.0 de,https://creativecommons.org/licenses/by-sa/3.0/de/deed.en,裁切、轉灰階、統一調色、模糊納粹徽章
+public/assets/portraits/gen-ger-03.webp,威廉·馮·李布,"https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-L08126,_Wilhelm_Ritter_von_Leeb_(cropped).jpg",Schwz.,CC BY-SA 3.0 de,https://creativecommons.org/licenses/by-sa/3.0/de/deed.en,裁切、轉灰階、統一調色、模糊納粹徽章
+public/assets/portraits/gen-ger-04.webp,君特·馮·克魯格,"https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1973-139-14,_G%C3%BCnther_v._Kluge_(cropped)(3).jpg",Unknown author Unknown author,CC BY-SA 3.0 de,https://creativecommons.org/licenses/by-sa/3.0/de/deed.en,裁切、轉灰階、統一調色、模糊納粹徽章
+public/assets/portraits/gen-ger-05.webp,埃瓦爾德·馮·克萊斯特,"https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1986-0210-503,_General_Ewald_von_Kleist_(3x4).jpg","Hartmann, Fritz",CC BY-SA 3.0 de,https://creativecommons.org/licenses/by-sa/3.0/de/deed.en,裁切、轉灰階、統一調色、模糊納粹徽章
+public/assets/portraits/gen-ger-06.webp,赫爾曼·霍特,"https://commons.wikimedia.org/wiki/File:Hermann_Hoth,_defendant_in_High_Command_Trial.jpg","Office of Military Government for Germany, United States",Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/gen-ger-07.webp,埃爾溫·隆美爾,https://commons.wikimedia.org/wiki/File:Erwin-Rommel-1941_(2).jpg,Unknown author Unknown author,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色、模糊納粹徽章
+public/assets/portraits/gen-ger-08.webp,瓦爾特·莫德爾,https://commons.wikimedia.org/wiki/File:Walther_Model_on_the_front_(b)_(cropped).jpg,Unknown author Unknown author,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色、模糊納粹徽章
+public/assets/portraits/gen-ger-09.webp,弗里德里希·保盧斯,https://commons.wikimedia.org/wiki/File:Friedrich_Paulus.jpg,Unknown author Unknown author,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色、模糊納粹徽章
+public/assets/portraits/gen-ger-10.webp,戈特哈德·海因里希,https://commons.wikimedia.org/wiki/File:Gotthard_Heinrici_(cropped)(2).jpg,Creator:Ludwig Knobloch,CC BY-SA 3.0 de,https://creativecommons.org/licenses/by-sa/3.0/de/deed.en,裁切、轉灰階、統一調色、模糊納粹徽章
+public/assets/portraits/gen-ger-11.webp,馬克西米連·馮·魏克斯,https://commons.wikimedia.org/wiki/File:Maximillian_von_Weichs.jpg,German Military Photographer,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色、模糊納粹徽章
+public/assets/portraits/gen-ger-12.webp,爾文·馮·維茨萊本,https://commons.wikimedia.org/wiki/File:Erwin_v._Witzleben_(3x4_cropped).jpg,Heinrich Hoffmann,CC BY-SA 3.0 de,https://creativecommons.org/licenses/by-sa/3.0/de/deed.en,裁切、轉灰階、統一調色、模糊納粹徽章
+public/assets/portraits/gen-ger-13.webp,愛德華·迪特爾,"https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1984-019-20,_Eduard_Dietl.jpg",Bauriedl,CC BY-SA 3.0 de,https://creativecommons.org/licenses/by-sa/3.0/de/deed.en,裁切、轉灰階、統一調色、模糊納粹徽章
+public/assets/portraits/gen-ger-14.webp,埃里希·赫普納,"https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1971-068-10,_Erich_Hoepner.jpg",Unknown author Unknown author,CC BY-SA 3.0 de,https://creativecommons.org/licenses/by-sa/3.0/de/deed.en,裁切、轉灰階、統一調色、模糊納粹徽章
+public/assets/portraits/gen-eng-01.webp,阿奇博爾德·韋維爾,"https://commons.wikimedia.org/wiki/File:Archibald_Wavell,_1st_Earl_Wavell.jpg",Bassano Ltd,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/gen-eng-02.webp,哈羅德·亞歷山大,https://commons.wikimedia.org/wiki/File:Harold_Alexander_E010750678-v8.jpg,Department of National Defence of Canada,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/gen-eng-03.webp,伯納德·蒙哥馬利,"https://commons.wikimedia.org/wiki/File:General_Sir_Bernard_Montgomery_in_England,_1943_TR1036_(cropped).jpg",Possibly Edward George William Malindine,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/gen-eng-04.webp,克勞德·奧金萊克,https://commons.wikimedia.org/wiki/File:Claude_Auchinleck_Cecil_Beaton_photo.jpg,Cecil Beaton,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/gen-eng-05.webp,威廉·斯利姆,https://commons.wikimedia.org/wiki/File:British_Generals_1939-1945_IND3595.jpg,No 9 Army Film & Photographic Unit,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/gen-eng-06.webp,理查·奧康納,https://commons.wikimedia.org/wiki/File:RichardO%27Connor.jpg,No 5 Army Film & Photographic Unit : Hewitt (Sgt),Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/gen-eng-07.webp,布萊恩·霍羅克斯,https://commons.wikimedia.org/wiki/File:British_Generals_1939-1945_E16462.jpg,Geoffrey Keating,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/gen-eng-08.webp,邁爾斯·鄧普西,"https://commons.wikimedia.org/wiki/File:Lieutenant_General_M_C_Dempsey,_Cb,_Dso,_Mc,_Commander_in_Chief,_British_Second_Army,_April_1944_TR1654_(cropped).jpg",War Office official photographer,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/gen-eng-09.webp,奧利弗·里斯,"https://commons.wikimedia.org/wiki/File:Lieutenant_General_Sir_Oliver_Leese,_commander_of_the_British_Eighth_Army_in_Italy,_30_April_1944._TR1759.jpg","Tanner (Capt), War Office official photographer",Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/gen-eng-10.webp,亨利·梅特蘭·威爾遜,https://commons.wikimedia.org/wiki/File:Hmwilson1944.jpg,uploaded to Wikipedia in February 2006 by Op. Deo ( log ),Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/gen-eng-11.webp,約翰·迪爾,"https://commons.wikimedia.org/wiki/File:The_British_Army_in_North_Africa,_1941_E2384E.jpg","Jarche, J (Mr)",Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/gen-eng-12.webp,尼爾·里奇,https://commons.wikimedia.org/wiki/File:Neil_Ritchie.jpg,"Mapham, J (Sgt), No 5 Army Film & Photographic Unit",Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/gen-fra-01.webp,加斯東·比約特,https://commons.wikimedia.org/wiki/File:Gaston-Henri_Billotte.png,Unknown author Unknown author,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/gen-fra-02.webp,夏爾·亨齊熱,https://commons.wikimedia.org/wiki/File:G%C3%A9n%C3%A9ral_Charles_Huntziger.jpg,Anonymous Unknown author (Keystone-France),Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/gen-fra-04.webp,讓·德·拉特爾·德·塔西尼,https://commons.wikimedia.org/wiki/File:Jean_de_Lattre_de_Tassigny_(1946).jpg,Willem van de Poll,CC BY-SA 3.0 nl,https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en,裁切、轉灰階、統一調色
+public/assets/portraits/gen-fra-05.webp,菲利普·勒克萊爾,https://commons.wikimedia.org/wiki/File:Leclerc-casque.jpg,"Downey John, from the US Office of War Information",Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/gen-fra-06.webp,阿方斯·朱安,"https://commons.wikimedia.org/wiki/File:Maarschalk_Juin_op_Ministerie_van_Oorlog_en_Hasselman_Staf,_Bestanddeelnr_905-3733_(cropped).jpg",Harry Pot for Anefo,CC0,http://creativecommons.org/publicdomain/zero/1.0/deed.en,裁切、轉灰階、統一調色
+public/assets/portraits/gen-fra-07.webp,安德烈·普雷特拉,https://commons.wikimedia.org/wiki/File:Pr%C3%A9telat-portrait-1939-A.jpg,indéfinissable,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/gen-fra-09.webp,安德烈·科拉普,https://commons.wikimedia.org/wiki/File:G%C3%A9n%C3%A9ral_Corap_(%3F)_-_exercices_combin%C3%A9s_de_1932_(cropped).jpg,Agence de presse Mondial Photo-Presse,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/gen-fra-11.webp,安托萬·貝松,"https://commons.wikimedia.org/wiki/File:G%C3%A9n%C3%A9ral_Besson,_commandant_de_la_15%C3%A8me_Division_Nord,_et_son_chef_d%27Etat_Major_(cropped).jpg",Agence de presse Mondial Photo-Presse,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/gen-fra-12.webp,馬里-皮埃爾·柯尼希,https://commons.wikimedia.org/wiki/File:Marie-Pierre_K%C5%93nig.jpg,Unknown author Unknown author (Hulton Archive),Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/gen-ita-01.webp,魯道夫·格拉齊亞尼,https://commons.wikimedia.org/wiki/File:Marshal_Rodolfo_Graziani_potrait.jpg,Unknown author Unknown author,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/gen-ita-03.webp,埃托雷·巴斯蒂科,https://commons.wikimedia.org/wiki/File:Ettore_Bastico.jpg,Unknown author Unknown author,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/gen-ita-04.webp,烏戈·卡瓦萊羅,https://commons.wikimedia.org/wiki/File:Ugo_Cavallero.jpg,Unknown author Unknown author,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/gen-ita-05.webp,卡洛·傑洛索,https://commons.wikimedia.org/wiki/File:Carlo_Geloso.jpg,Unknown author Unknown author,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/gen-ita-08.webp,安尼巴萊·貝爾貢佐利,https://commons.wikimedia.org/wiki/File:Annibale_Bergonzoli.jpg,"No 1 Army Film & Photographic Unit, Keating G (Capt)",Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/gen-sov-01.webp,謝苗·鐵木辛哥,https://commons.wikimedia.org/wiki/File:Semyon_Timoshenko_(cropped).jpg,Unknown author Unknown author,CC BY 4.0,https://creativecommons.org/licenses/by/4.0,裁切、轉灰階、統一調色
+public/assets/portraits/gen-sov-02.webp,謝苗·布瓊尼,https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%88%D0%B0%D0%BB_%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%A1%D0%BE%D1%8E%D0%B7%D0%B0_%D0%A1%D0%B5%D0%BC%D1%91%D0%BD_%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87_%D0%91%D1%83%D0%B4%D1%91%D0%BD%D0%BD%D1%8B%D0%B9.jpg,не указан,CC BY 4.0,https://creativecommons.org/licenses/by/4.0,裁切、轉灰階、統一調色
+public/assets/portraits/gen-sov-03.webp,康斯坦丁·羅科索夫斯基,https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%88%D0%B0%D0%BB_%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%A1%D0%BE%D1%8E%D0%B7%D0%B0_%D0%B4%D0%B2%D0%B0%D0%B6%D0%B4%D1%8B_%D0%93%D0%B5%D1%80%D0%BE%D0%B9_%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%A1%D0%BE%D1%8E%D0%B7%D0%B0_%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD_%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_%D0%A0%D0%BE%D0%BA%D0%BE%D1%81%D1%81%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_(cropped).jpg,Unknown author Unknown author,CC BY 4.0,https://creativecommons.org/licenses/by/4.0,裁切、轉灰階、統一調色
+public/assets/portraits/gen-sov-04.webp,伊萬·科涅夫,https://commons.wikimedia.org/wiki/File:Ivan_Stepanovich_Konev_(cropped).jpg,Unknown author Unknown author,CC BY 4.0,https://creativecommons.org/licenses/by/4.0,裁切、轉灰階、統一調色
+public/assets/portraits/gen-sov-05.webp,亞歷山大·華西列夫斯基,https://commons.wikimedia.org/wiki/File:Aleksandr_Vasilevsky_4.jpg,Unknown author Unknown author,CC BY 4.0,https://creativecommons.org/licenses/by/4.0,裁切、轉灰階、統一調色
+public/assets/portraits/gen-sov-06.webp,尼古拉·瓦圖京,https://commons.wikimedia.org/wiki/File:Nikolai_Vatutin_3.jpg,Unknown author.,CC BY 4.0,https://creativecommons.org/licenses/by/4.0,裁切、轉灰階、統一調色
+public/assets/portraits/gen-sov-07.webp,羅季翁·馬利諾夫斯基,https://commons.wikimedia.org/wiki/File:Rodion_Malinovsky_1_(cropped)(2).jpg,Unknown author Unknown author,CC BY 4.0,https://creativecommons.org/licenses/by/4.0,裁切、轉灰階、統一調色
+public/assets/portraits/gen-sov-08.webp,費奧多爾·托爾布欣,https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%88%D0%B0%D0%BB_%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%A1%D0%BE%D1%8E%D0%B7%D0%B0_%D0%A4.%D0%98._%D0%A2%D0%BE%D0%BB%D0%B1%D1%83%D1%85%D0%B8%D0%BD.jpg,Unknown author Unknown author,CC BY 4.0,https://creativecommons.org/licenses/by/4.0,裁切、轉灰階、統一調色
+public/assets/portraits/gen-sov-09.webp,瓦西里·崔可夫,https://commons.wikimedia.org/wiki/File:Vasily_Ivanovich_Chuikov.jpg,Министерство обороны СССР,CC BY 4.0,https://creativecommons.org/licenses/by/4.0,裁切、轉灰階、統一調色
+public/assets/portraits/gen-sov-10.webp,基里爾·梅列茨科夫,https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B8%D1%80%D0%B8%D0%BB%D0%BB_%D0%90%D1%84%D0%B0%D0%BD%D0%B0%D1%81%D1%8C%D0%B5%D0%B2%D0%B8%D1%87_%D0%9C%D0%B5%D1%80%D0%B5%D1%86%D0%BA%D0%BE%D0%B2_%D1%81_%D1%81%D1%8B%D0%BD%D0%BE%D0%BC_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D0%BE%D0%BC_(cropped).jpg,не указан,CC BY 4.0,https://creativecommons.org/licenses/by/4.0,裁切、轉灰階、統一調色
+public/assets/portraits/gen-sov-11.webp,伊萬·巴格拉米揚,https://commons.wikimedia.org/wiki/File:%D0%91%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D1%8F%D0%BD_%D0%98%D0%B2%D0%B0%D0%BD_%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%BE%D1%84%D0%BE%D1%80%D0%BE%D0%B2%D0%B8%D1%87.jpg,Unknown photographer,CC BY 4.0,https://creativecommons.org/licenses/by/4.0,裁切、轉灰階、統一調色
+public/assets/portraits/gen-sov-12.webp,列昂尼德·戈沃羅夫,https://commons.wikimedia.org/wiki/File:Leonid_Govorov_1.jpg,Министерство обороны Российской Федерации,CC BY 4.0,https://creativecommons.org/licenses/by/4.0,裁切、轉灰階、統一調色
+public/assets/portraits/gen-sov-13.webp,安德烈·葉廖緬科,https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%88%D0%B0%D0%BB_%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%A1%D0%BE%D1%8E%D0%B7%D0%B0_%D0%93%D0%B5%D1%80%D0%BE%D0%B9_%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%A1%D0%BE%D1%8E%D0%B7%D0%B0_%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B9_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_%D0%95%D1%80%D1%91%D0%BC%D0%B5%D0%BD%D0%BA%D0%BE_(cropped).jpg,Unknown author Unknown author,CC BY 4.0,https://creativecommons.org/licenses/by/4.0,裁切、轉灰階、統一調色
+public/assets/portraits/gen-sov-14.webp,帕維爾·羅特米斯特羅夫,https://commons.wikimedia.org/wiki/File:Rotmistrov_PA.jpg,Unknown author Unknown author,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/sci-ger-01.webp,維爾納·海森堡,https://commons.wikimedia.org/wiki/File:Werner_Heisenberg_Portrait_(3x4_cropped).jpg,Unknown author Unknown author,CC BY-SA 3.0 de,https://creativecommons.org/licenses/by-sa/3.0/de/deed.en,裁切、轉灰階、統一調色
+public/assets/portraits/sci-ger-02.webp,奧托·哈恩,https://commons.wikimedia.org/wiki/File:Otto_Hahn_1970.jpg,"Basch, [...] / Opdracht Anefo",CC BY-SA 3.0 nl,https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en,裁切、轉灰階、統一調色
+public/assets/portraits/sci-ger-03.webp,華納·馮·布朗,https://commons.wikimedia.org/wiki/File:Wernher_von_Braun_crop.jpg,NASA/MSFC,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/sci-ger-04.webp,漢斯·馮·奧海恩,https://commons.wikimedia.org/wiki/File:Hans_von_Ohain_(USAF).jpg,Hans_Von_Ohain_USAF.jpg : U.S. Air Force,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/sci-ger-05.webp,斐迪南·保時捷,"https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-2005-1017-525,_Dr._Ferdinand_Porsche.jpg",Unknown author Unknown author,CC BY-SA 3.0 de,https://creativecommons.org/licenses/by-sa/3.0/de/deed.en,裁切、轉灰階、統一調色
+public/assets/portraits/sci-eng-03.webp,弗蘭克·惠特爾,https://commons.wikimedia.org/wiki/File:Frank_Whittle_CH_011867_crop.jpg,British Government,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/sci-eng-04.webp,巴恩斯·沃利斯,https://commons.wikimedia.org/wiki/File:Barnes_Wallis_(RNV).jpg,Unknown author.,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/sci-eng-05.webp,珀西·霍巴特,https://commons.wikimedia.org/wiki/File:Percy_Hobart.jpg,"Tanner (Lt), War Office official photographer Post-Work: User:W.wolny",Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/sci-fra-01.webp,弗雷德里克·約里奧-居里,https://commons.wikimedia.org/wiki/File:Joliot-Curie_Harcourt_1948_3.jpg,Studio Harcourt,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/sci-fra-03.webp,勒內·勒杜克,https://commons.wikimedia.org/wiki/File:Leducren%C3%A9.jpg,Futura Science,CC BY 4.0,https://creativecommons.org/licenses/by/4.0,裁切、轉灰階、統一調色
+public/assets/portraits/sci-fra-04.webp,路易·雷諾,https://commons.wikimedia.org/wiki/File:Louis_Renault_en_1918.jpg,Automobilia-L'Automobile aux Armées,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/sci-ita-01.webp,愛德華多·阿馬爾迪,https://commons.wikimedia.org/wiki/File:Edoardo_Amaldi_1960.jpg,Unknown (Mondadori Publishers),Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/sci-ita-03.webp,朱塞佩·羅薩泰利,https://commons.wikimedia.org/wiki/File:Ing._Celestino_Rosatelli.png,AAVV,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/sci-sov-01.webp,伊格爾·庫爾恰托夫,https://commons.wikimedia.org/wiki/File:Igor_Kurchatov_001.png,Unknown author Unknown author,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/sci-sov-03.webp,謝爾蓋·科羅廖夫,https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B8%D0%BD%D0%B0_%D0%B8_%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D1%8B_(cropped).jpg,Unknown author Unknown author,CC BY 4.0,https://creativecommons.org/licenses/by/4.0,裁切、轉灰階、統一調色
+public/assets/portraits/sci-sov-05.webp,約瑟夫·科京,"https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D1%82%D0%B8%D0%BD,_%D0%96%D0%BE%D0%B7%D0%B5%D1%84_%D0%AF%D0%BA%D0%BE%D0%B2%D0%BB%D0%B5%D0%B2%D0%B8%D1%87_001.png",Unknown author Unknown author,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/cap-ger-01.webp,恩斯特·林德曼,"https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101II-MN-1361-21A,_Schlachtschiff_Bismarck,_Kapit%C3%A4n_Ernst_Lindemann.jpg",Winkelmann,CC BY-SA 3.0 de,https://creativecommons.org/licenses/by-sa/3.0/de/deed.en,裁切、轉灰階、統一調色、模糊納粹徽章
+public/assets/portraits/cap-ger-02.webp,赫爾穆特·布林克曼,"https://commons.wikimedia.org/wiki/File:Kapit%C3%A4n_zur_See_Helmuth_Brinkmann,_Auf_der_Br%C3%BCcke_des_Schweren_Kreuzers_Prinz_Eugen_1942.jpg",Oberkommando der Wehrmacht,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色、模糊納粹徽章
+public/assets/portraits/cap-ger-04.webp,庫爾特-凱撒·霍夫曼,"https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-2004-1123-500,_Kurt-C%C3%A4sar_Hoffmann.jpg",Schenck,CC BY-SA 3.0 de,https://creativecommons.org/licenses/by-sa/3.0/de/deed.en,裁切、轉灰階、統一調色、模糊納粹徽章
+public/assets/portraits/cap-eng-01.webp,約翰·利奇,https://commons.wikimedia.org/wiki/File:Captain_J_C_Leach.jpg,Horton (Capt) War Office official photographer,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/cap-eng-03.webp,弗雷德里克·貝爾,"https://commons.wikimedia.org/wiki/File:Frederick_Secker_Bell,_Royal_Navy.jpg",Unknown author Unknown author,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/cap-fra-03.webp,路易·科利內,"https://commons.wikimedia.org/wiki/File:Capitaine_de_fr%C3%A9gate_Collinet,_du_Foch_-_btv1b532362066.jpg",Agence Rol. Agence photographique (commanditaire),Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/portraits/cap-ita-01.webp,阿多內·德爾·奇馬,https://commons.wikimedia.org/wiki/File:Adone_Del_Cima.jpg,Unknown author Unknown author,Public domain,https://creativecommons.org/publicdomain/mark/1.0/,裁切、轉灰階、統一調色
+public/assets/key/key-menu.webp,key-menu,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,縮放、轉檔
+public/assets/key/key-loading.webp,key-loading,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,縮放、轉檔
+public/assets/focus/focus-mine.webp,focus-mine,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/focus/focus-steel.webp,focus-steel,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/focus/focus-oil.webp,focus-oil,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/focus/focus-shipyard.webp,focus-shipyard,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/focus/focus-radio.webp,focus-radio,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/focus/focus-tank.webp,focus-tank,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/focus/focus-gun.webp,focus-gun,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/focus/focus-submarine.webp,focus-submarine,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/focus/focus-anchor.webp,focus-anchor,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/focus/focus-flag.webp,focus-flag,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/focus/focus-crown.webp,focus-crown,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/focus/focus-hammer.webp,focus-hammer,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/focus/focus-wheat.webp,focus-wheat,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/focus/focus-scales.webp,focus-scales,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/focus/focus-coins.webp,focus-coins,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/focus/focus-megaphone.webp,focus-megaphone,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/focus/focus-globe.webp,focus-globe,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/focus/focus-map.webp,focus-map,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/focus/focus-fort.webp,focus-fort,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/focus/focus-truck.webp,focus-truck,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/focus/focus-parachute.webp,focus-parachute,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/focus/focus-mountain.webp,focus-mountain,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/focus/focus-people.webp,focus-people,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/focus/focus-radar.webp,focus-radar,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/focus/focus-flask.webp,focus-flask,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/focus/focus-wire.webp,focus-wire,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/focus/focus-letter.webp,focus-letter,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/focus/focus-chain.webp,focus-chain,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/focus/focus-gavel.webp,focus-gavel,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/focus/focus-key.webp,focus-key,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/focus/focus-suitcase.webp,focus-suitcase,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/focus/focus-broken.webp,focus-broken,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/focus/focus-ships.webp,focus-ships,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/focus/focus-dam.webp,focus-dam,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/focus/focus-ski.webp,focus-ski,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/focus/focus-church.webp,focus-church,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-inf1918.webp,equip-inf1918,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-inf1936.webp,equip-inf1936,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-support.webp,equip-support,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-art1918.webp,equip-art1918,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-art1936.webp,equip-art1936,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-at1936.webp,equip-at1936,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-aa1936.webp,equip-aa1936,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-truck.webp,equip-truck,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-train.webp,equip-train,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-armtrain1936.webp,equip-armtrain1936,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-railgun1939.webp,equip-railgun1939,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-ltank1934.webp,equip-ltank1934,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-ltank1936.webp,equip-ltank1936,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-mtank1936.webp,equip-mtank1936,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-fighter1933.webp,equip-fighter1933,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-fighter1936.webp,equip-fighter1936,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-cas1936.webp,equip-cas1936,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-tac1936.webp,equip-tac1936,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-nav1936.webp,equip-nav1936,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-convoy.webp,equip-convoy,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-sub1936.webp,equip-sub1936,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-dd1936.webp,equip-dd1936,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-cl1936.webp,equip-cl1936,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-ca1936.webp,equip-ca1936,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-bb1936.webp,equip-bb1936,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-cv1936.webp,equip-cv1936,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-sub1922.webp,equip-sub1922,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-dd1922.webp,equip-dd1922,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-cl1922.webp,equip-cl1922,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-ca1922.webp,equip-ca1922,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-bb1922.webp,equip-bb1922,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-bc1922.webp,equip-bc1922,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-cv1922.webp,equip-cv1922,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-bc1936.webp,equip-bc1936,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-trans1936.webp,equip-trans1936,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-trans1941.webp,equip-trans1941,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-inf1939.webp,equip-inf1939,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-inf1942.webp,equip-inf1942,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-art1939.webp,equip-art1939,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-art1942.webp,equip-art1942,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-at1940.webp,equip-at1940,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-at1943.webp,equip-at1943,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-aa1940.webp,equip-aa1940,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-aa1943.webp,equip-aa1943,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-half1940.webp,equip-half1940,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-half1942.webp,equip-half1942,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-ltank1941.webp,equip-ltank1941,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-mtank1939.webp,equip-mtank1939,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-mtank1941.webp,equip-mtank1941,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-mtank1943.webp,equip-mtank1943,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-htank1936.webp,equip-htank1936,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-htank1941.webp,equip-htank1941,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-htank1943.webp,equip-htank1943,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-shtank1944.webp,equip-shtank1944,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-heli1944.webp,equip-heli1944,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-v1944.webp,equip-v1944,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-r1944.webp,equip-r1944,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-jetbomb1945.webp,equip-jetbomb1945,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-subx1943.webp,equip-subx1943,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-atank1942.webp,equip-atank1942,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-fighter1940.webp,equip-fighter1940,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-fighter1944.webp,equip-fighter1944,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-jet1945.webp,equip-jet1945,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-hfighter1936.webp,equip-hfighter1936,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-hfighter1940.webp,equip-hfighter1940,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-hfighter1944.webp,equip-hfighter1944,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-cas1940.webp,equip-cas1940,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-cas1944.webp,equip-cas1944,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-tac1940.webp,equip-tac1940,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-tac1944.webp,equip-tac1944,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-nav1940.webp,equip-nav1940,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-nav1944.webp,equip-nav1944,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-strat1936.webp,equip-strat1936,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-strat1940.webp,equip-strat1940,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-strat1944.webp,equip-strat1944,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-sub1940.webp,equip-sub1940,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-sub1944.webp,equip-sub1944,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-dd1940.webp,equip-dd1940,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-dd1944.webp,equip-dd1944,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-cl1940.webp,equip-cl1940,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-cl1944.webp,equip-cl1944,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-ca1940.webp,equip-ca1940,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-ca1944.webp,equip-ca1944,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-bb1940.webp,equip-bb1940,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-bb1944.webp,equip-bb1944,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-cv1940.webp,equip-cv1940,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/equip/equip-cv1944.webp,equip-cv1944,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/part/part-turret.webp,part-turret,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/part/part-tankgun.webp,part-tankgun,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/part/part-suspension.webp,part-suspension,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/part/part-plate.webp,part-plate,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/part/part-tankengine.webp,part-tankengine,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/part/part-tankradio.webp,part-tankradio,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/part/part-smoke.webp,part-smoke,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/part/part-ammo.webp,part-ammo,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/part/part-tools.webp,part-tools,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/part/part-radial.webp,part-radial,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/part/part-mg.webp,part-mg,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/part/part-cannon.webp,part-cannon,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/part/part-gunturret.webp,part-gunturret,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/part/part-tank.webp,part-tank,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/part/part-bombs.webp,part-bombs,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/part/part-torpedo.webp,part-torpedo,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/part/part-sight.webp,part-sight,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/part/part-airradar.webp,part-airradar,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/part/part-naval.webp,part-naval,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/part/part-secondary.webp,part-secondary,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/part/part-flak.webp,part-flak,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/part/part-tubes.webp,part-tubes,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/part/part-director.webp,part-director,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/part/part-shipradar.webp,part-shipradar,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/part/part-depth.webp,part-depth,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/part/part-hangar.webp,part-hangar,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/part/part-turbine.webp,part-turbine,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/medal/medal-valour.webp,medal-valour,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/medal/medal-steadfast.webp,medal-steadfast,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/medal/medal-ring.webp,medal-ring,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/medal/medal-winter.webp,medal-winter,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/medal/medal-city.webp,medal-city,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/medal/medal-endure.webp,medal-endure,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/medal/medal-beach.webp,medal-beach,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/medal/medal-rough.webp,medal-rough,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/agent/agent-diplomat.webp,agent-diplomat,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/agent/agent-merchant.webp,agent-merchant,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/agent/agent-reporter.webp,agent-reporter,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/agent/agent-exile.webp,agent-exile,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/agent/agent-cipher.webp,agent-cipher,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/agent/agent-network.webp,agent-network,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/agent/agent-sabotage.webp,agent-sabotage,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/agent/agent-arrest.webp,agent-arrest,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/agent/agent-radio.webp,agent-radio,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/raid/raid-dam.webp,raid-dam,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/raid/raid-field.webp,raid-field,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/raid/raid-atomic.webp,raid-atomic,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/raid/raid-port.webp,raid-port,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/raid/raid-rescue.webp,raid-rescue,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/raid/raid-fail.webp,raid-fail,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/project/project-hobart.webp,project-hobart,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/project/project-harbour.webp,project-harbour,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/project/project-superheavy.webp,project-superheavy,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/project/project-midget.webp,project-midget,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/project/project-bigsub.webp,project-bigsub,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/project/project-guided.webp,project-guided,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/project/project-heli.webp,project-heli,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/project/project-jet.webp,project-jet,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/project/project-jetbomb.webp,project-jetbomb,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/project/project-cruise.webp,project-cruise,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/project/project-ballistic.webp,project-ballistic,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/project/project-pile.webp,project-pile,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/project/project-bomb.webp,project-bomb,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,去背、切割、縮放
+public/assets/events/event-exile.webp,event-exile,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,縮放、轉檔
+public/assets/events/event-return.webp,event-return,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,縮放、轉檔
+public/assets/events/event-civilwar.webp,event-civilwar,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,縮放、轉檔
+public/assets/events/event-union.webp,event-union,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,縮放、轉檔
+public/assets/events/event-palace.webp,event-palace,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,縮放、轉檔
+public/assets/events/event-colony.webp,event-colony,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,縮放、轉檔
