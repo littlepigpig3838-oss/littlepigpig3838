@@ -471,3 +471,5 @@ public/assets/events/event-civilwar.webp,event-civilwar,Gemini App（使用者�
 public/assets/events/event-union.webp,event-union,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,縮放、轉檔
 public/assets/events/event-palace.webp,event-palace,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,縮放、轉檔
 public/assets/events/event-colony.webp,event-colony,Gemini App（使用者產出）,AI 生成,依 Google 服務條款使用,,縮放、轉檔
+
+public/assets/mods/example-bretagne.json,example-mod,本專案,本專案原創,專案自有,,範例模組（虛構內容）

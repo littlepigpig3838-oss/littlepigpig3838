@@ -1,0 +1,48 @@
+{
+  "format": 1,
+  "id": "example-bretagne",
+  "name": "範例模組：布列塔尼",
+  "version": "1.0.0",
+  "author": "1936 歐洲戰略",
+  "description": "示範如何新增一個國家、國策樹、裝備、科技與事件。內容純屬虛構，與史實無關。",
+  "countries": [
+    {
+      "tag": "BRT",
+      "name": "布列塔尼",
+      "color": "#8f7f5a",
+      "capital": "布雷斯特",
+      "states": ["雷恩"],
+      "flag": { "dir": "h", "colors": ["#1b1b1b", "#ece7da", "#1b1b1b", "#ece7da", "#1b1b1b"] },
+      "text": "虛構的海岸小國，以漁港與造船廠維生，陸上唯一的鄰國是法國。",
+      "ideology": "democratic",
+      "leaders": { "democratic": "揚·勒戈夫" },
+      "start": { "civ": 4, "mil": 2, "dock": 2, "stability": 0.65, "warSupport": 0.25, "laws": [1, 0, 1], "convoys": 40, "army": 40, "hydro": 2, "planes": [20, 0, 0], "ships": [0, 0, 0, 0, 4, 3], "res": [["steel", -1.7, 48.1, 6], ["tungsten", -2.5, 48.2, 2]] }
+    }
+  ],
+  "techs": {
+    "inf": ["#海岸部隊", "brtcoast|海岸巡防訓練|1937|inf2|def+3|i:infantry"]
+  },
+  "equipment": [
+    { "id": "brtrifle", "name": "布列塔尼式步槍", "like": "inf1936", "year": 1937, "cost": 0.48, "tech": "brtcoast", "res": { "steel": 2 }, "stats": { "soft": 7, "def": 25 } }
+  ],
+  "focuses": [
+    {
+      "tree": "BRT",
+      "rows": [
+        "#sea|海洋與高地|hist",
+        "harbour|整建布雷斯特港||dock1 infra1@雷恩|h36.4 i:port",
+        "coast|海岸守備|harbour|tech:brtcoast nat{def+5}|h36.12 i:coastFort",
+        "arsenal|自有兵工廠|harbour|mil1 eq:brtrifle:500|h37.6",
+        "channel|海峽協定|coast|dip:rel:ENG>25:與英國改善關係 dip:ev:brt_letter|h38.3 x:neutral",
+        "neutral|武裝中立|coast|nat{def+8 consumer-1} ws5|x:channel",
+        "guard|公民衛隊|arsenal,channel/neutral|men15000 nat{men+5}|h39.6"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "brt_letter", "to": "ENG", "pic": "harbor", "title": "來自布雷斯特的信", "text": "布列塔尼政府提議共同巡邏海峽西口，並希望取得安全承諾。",
+      "opts": [{ "text": "給予安全保障", "fx": "dip:guar:BRT dip:rel:BRT>20", "weight": 3, "hist": true }, { "text": "只同意通商", "fx": "pp15 dip:rel:BRT>5", "weight": 1 }]
+    }
+  ]
+}
